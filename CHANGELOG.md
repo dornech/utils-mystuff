@@ -2,6 +2,24 @@
 
 
 
+## [v1.2.1](https://github.com/dornech/utils-mystuff/releases/tag/v1.2.1)  (2026-12-02) 
+
+### Bug fixes
+
+- Update github.com/maresb/hatch-vcs-footgun-example to version 2.0
+(['2fbbc97'](https://github.com/dornech/utils-mystuff/commit/2fbbc972f6923a3c3ed977b51904b20e7c5f599f))
+- Read the installed version unless VCS lookup is requested
+(['a662c52'](https://github.com/dornech/utils-mystuff/commit/a662c52890a5af5727ae5e8dc691af6e66863e89))
+- Remove the package self-dependency
+(['e82ee91'](https://github.com/dornech/utils-mystuff/commit/e82ee910e826d8787b8d7a33779b15c34efa3c5f))
+- Add "fetch-depth:0" to checkout macro in GitHub Actions
+(['16baf46'](https://github.com/dornech/utils-mystuff/commit/16baf4614b43deb40bc567ac090ca1f89b18b196))
+
+### Build system
+
+- **deps**: Fix dependabot.yml to avoid errors during execution
+ (['480a99f'](https://github.com/dornech/utils-mystuff/commit/480a99ffdccf08a74c3f391b8ac95470e09a52a0))
+
 ## [v1.2.0](https://github.com/dornech/utils-mystuff/releases/tag/v1.2.0)  (2026-11-08) 
 
 ### Features
@@ -46,6 +64,7 @@
 
 - Disable new docsig rules SIG305, SIG306 in pyproject.toml
 (['3ff1a17'](https://github.com/dornech/utils-mystuff/commit/3ff1a1764b16d58b41d8317ce673121ee659dee9))
+
 
 ## [v1.1.0](https://github.com/dornech/utils-mystuff/releases/tag/v1.1.0)  (2026-06-18) 
 
