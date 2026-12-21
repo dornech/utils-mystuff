@@ -2,6 +2,22 @@
 
 
 
+## [v1.2.2](https://github.com/dornech/utils-mystuff/releases/tag/v1.2.2)  (2026-12-21) 
+
+### Bug fixes
+
+- Adjust release-drafter.yml and draft.yml for v8 of GitHub release-drafter
+(['61e0bc1'](https://github.com/dornech/utils-mystuff/commit/61e0bc1d131ce9c9a555117282e28ffdd76884ad))
+- Update github.com/maresb/hatch-vcs-footgun-example to version 2.0 - fix test_version.py
+(['1bed337'](https://github.com/dornech/utils-mystuff/commit/1bed337f3c11b7e651a1c806efa4431de55d0db2))
+- Update github.com/maresb/hatch-vcs-footgun-example to version 2.0 - fix version.py
+(['34b4f3b'](https://github.com/dornech/utils-mystuff/commit/34b4f3bdc7a47dece37d395ddef9fa8468e61ef9))
+
+### Build system
+
+- **deps**: Bump crazy-max/ghaction-github-labeler from 6.0.0 to 7.0.0
+ (['0ec9ff7'](https://github.com/dornech/utils-mystuff/commit/0ec9ff7b5197dbac022e7eb987e1bb37734c0385))
+
 ## [v1.2.1](https://github.com/dornech/utils-mystuff/releases/tag/v1.2.1)  (2026-12-02) 
 
 ### Bug fixes
@@ -19,6 +35,7 @@
 
 - **deps**: Fix dependabot.yml to avoid errors during execution
  (['480a99f'](https://github.com/dornech/utils-mystuff/commit/480a99ffdccf08a74c3f391b8ac95470e09a52a0))
+
 
 ## [v1.2.0](https://github.com/dornech/utils-mystuff/releases/tag/v1.2.0)  (2026-11-08) 
 
